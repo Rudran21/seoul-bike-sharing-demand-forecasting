@@ -1,0 +1,8 @@
+Model,Dataset,MAE,RMSE,R2_Score
+Naive - Previous Hour,Validation,238.12,337.53,0.7423
+Naive - Previous Day,Validation,369.73,596.8,0.1943
+Linear Regression,Validation,187.39,275.32,0.8285
+Random Forest,Train,28.46,59.99,0.9913
+Random Forest,Validation,100.57,168.91,0.9355
+Naive - Previous Hour,Test,218.17,318.08,0.665
+Random Forest,Test,73.84,112.44,0.9581
